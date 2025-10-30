@@ -1,5 +1,5 @@
 {
-  "name": "serper-search-scrape-mcp-server",
+  "name": "@iflow-mcp/mcp-server-serper",
   "version": "0.2.0",
   "description": "Serper MCP Server supporting search and webpage scraping",
   "type": "module",
